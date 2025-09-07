@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anti-detect-browser"
+version = "0.1.0"
+description = "Reusable anti-detect browser toolkit for Selenium/Playwright in Python"
+authors = [{ name = "Your Name" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+	"selenium>=4.22.0",
+	"undetected-chromedriver>=3.5.5",
+	"playwright>=1.45.0",
+	"requests>=2.32.0",
+]
+
+[project.urls]
+Homepage = "https://example.com"
